@@ -1,0 +1,206 @@
+{
+  "capture_date": null,
+  "retrieved_date": "2026-12-05",
+  "representation": "User-supplied screenshot with browser chrome and black outer surround",
+  "source_notes": "Analyze the white webpage region only. The black surround and browser toolbar are part of the supplied capture. Original CSS viewport, device scale, capture date, font family, and font sizes are unknown. No live-site state inspected.",
+  "regions": [
+    {
+      "id": "E001",
+      "label": "Visible webpage",
+      "box": {
+        "x": 27,
+        "y": 34,
+        "width": 670,
+        "height": 444
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 2,
+      "notes": "Approximate white content area; bottom is the visible browser boundary.",
+      "cropped_by_source": true
+    },
+    {
+      "id": "E002",
+      "label": "Date rail",
+      "box": {
+        "x": 31,
+        "y": 54,
+        "width": 50,
+        "height": 44
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 2,
+      "notes": "Visible 08 / Mi and two circular marks.",
+      "cropped_by_source": false
+    },
+    {
+      "id": "E003",
+      "label": "Event metadata",
+      "box": {
+        "x": 103,
+        "y": 36,
+        "width": 245,
+        "height": 14
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 2,
+      "notes": "Yellow strip: location, series, venue and time.",
+      "cropped_by_source": false
+    },
+    {
+      "id": "E004",
+      "label": "Speaker heading",
+      "box": {
+        "x": 105,
+        "y": 55,
+        "width": 119,
+        "height": 43
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 2,
+      "notes": "Three lines: speaker, practice, city.",
+      "cropped_by_source": false
+    },
+    {
+      "id": "E005",
+      "label": "Portrait",
+      "box": {
+        "x": 105,
+        "y": 106,
+        "width": 119,
+        "height": 160
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 2,
+      "notes": "Unframed monochrome portrait. No identification inferred from appearance.",
+      "cropped_by_source": false
+    },
+    {
+      "id": "E006",
+      "label": "Photo caption",
+      "box": {
+        "x": 105,
+        "y": 267,
+        "width": 32,
+        "height": 6
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 2,
+      "notes": "Small yellow-backed caption. Text not assessed for actual-size legibility.",
+      "cropped_by_source": false
+    },
+    {
+      "id": "E007",
+      "label": "Event description",
+      "box": {
+        "x": 105,
+        "y": 284,
+        "width": 240,
+        "height": 103
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 2,
+      "notes": "Compact left-aligned prose with visible hyphenation.",
+      "cropped_by_source": false
+    },
+    {
+      "id": "E008",
+      "label": "Source links",
+      "box": {
+        "x": 105,
+        "y": 403,
+        "width": 100,
+        "height": 20
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 2,
+      "notes": "Two website strings. Click behavior unknown.",
+      "cropped_by_source": false
+    },
+    {
+      "id": "E009",
+      "label": "Organizer identity",
+      "box": {
+        "x": 478,
+        "y": 46,
+        "width": 216,
+        "height": 56
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 2,
+      "notes": "Organization text and horizontal rule; mark at right is a separate unverified control.",
+      "cropped_by_source": false
+    },
+    {
+      "id": "E010",
+      "label": "Event separator",
+      "box": {
+        "x": 31,
+        "y": 432,
+        "width": 438,
+        "height": 2
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 2,
+      "notes": "Divider belongs to the event stream, not the whole page.",
+      "cropped_by_source": false
+    },
+    {
+      "id": "E011",
+      "label": "Next event beginning",
+      "box": {
+        "x": 31,
+        "y": 438,
+        "width": 369,
+        "height": 40
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 2,
+      "notes": "Partial next entry at viewport edge; not evidence of a layout clipping bug.",
+      "cropped_by_source": true
+    },
+    {
+      "id": "E012",
+      "label": "Top-right mark",
+      "box": {
+        "x": 686,
+        "y": 44,
+        "width": 8,
+        "height": 16
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 2,
+      "notes": "Two stacked circular marks; interactivity and purpose unknown.",
+      "cropped_by_source": false
+    }
+  ],
+  "pairs": [
+    [
+      "E002",
+      "E004"
+    ],
+    [
+      "E004",
+      "E005"
+    ],
+    [
+      "E005",
+      "E006"
+    ],
+    [
+      "E006",
+      "E007"
+    ],
+    [
+      "E007",
+      "E008"
+    ],
+    [
+      "E007",
+      "E009"
+    ],
+    [
+      "E005",
+      "E007"
+    ]
+  ]
+}

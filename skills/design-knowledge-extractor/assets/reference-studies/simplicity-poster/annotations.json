@@ -1,0 +1,504 @@
+{
+  "title": "Why this layout works - The Power of Simplicity",
+  "description": "Seven external callouts connect visible decisions to design principles and refinements. The source poster is preserved. Guides are manual estimates, not the designer's original grid.",
+  "width": 1640,
+  "height": 1550,
+  "background": "#EAE9E5",
+  "artwork": {
+    "source": "source.webp",
+    "sha256": "063cba9a1181e6e2b72615795c35110a9ce8b669a38f358449f210c2dbe3fcf4",
+    "source_width": 735,
+    "source_height": 1041,
+    "x": 445,
+    "y": 225,
+    "width": 735
+  },
+  "header": [
+    {
+      "x": 55,
+      "y": 52,
+      "value": "DESIGN KNOWLEDGE EXTRACTOR / REFERENCE STUDY 05",
+      "size": 14,
+      "weight": true,
+      "fill": "#59636A"
+    },
+    {
+      "x": 55,
+      "y": 99,
+      "value": "Why this layout works",
+      "size": 39,
+      "weight": true
+    },
+    {
+      "x": 55,
+      "y": 132,
+      "value": "The Power of Simplicity - visible decisions, principles, and refinements",
+      "size": 21
+    },
+    {
+      "x": 1280,
+      "y": 84,
+      "value": "5 strengths / 2 refinements",
+      "size": 16,
+      "weight": true
+    },
+    {
+      "x": 1280,
+      "y": 111,
+      "value": "Review: 05 December 2026",
+      "size": 16,
+      "fill": "#59636A"
+    }
+  ],
+  "guides": [
+    {
+      "points": [
+        [
+          38,
+          -30
+        ],
+        [
+          38,
+          1020
+        ]
+      ],
+      "label": {
+        "x": 483,
+        "y": 182,
+        "value": "x ≈ 38 px",
+        "size": 13,
+        "fill": "#9B655A"
+      }
+    },
+    {
+      "points": [
+        [
+          498,
+          -30
+        ],
+        [
+          498,
+          245
+        ]
+      ],
+      "label": {
+        "x": 943,
+        "y": 182,
+        "value": "x ≈ 498 px",
+        "size": 13,
+        "fill": "#9B655A"
+      }
+    },
+    {
+      "points": [
+        [
+          30,
+          925
+        ],
+        [
+          705,
+          925
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "A01",
+      "number": 1,
+      "status": "keep",
+      "box": [
+        55,
+        245,
+        310,
+        230
+      ],
+      "heading": [
+        "Few colors, rich surface"
+      ],
+      "body": [
+        "Blue repeats in the headings",
+        "and the chair. Creases add",
+        "variety inside one dominant",
+        "object, while the surrounding",
+        "graphic language stays quiet."
+      ],
+      "target": [
+        220,
+        158
+      ],
+      "route": [
+        [
+          375,
+          324
+        ],
+        [
+          414,
+          324
+        ],
+        [
+          414,
+          383
+        ]
+      ],
+      "evidence": "S05 E001/E004: blue headings and object; visible creases; material unknown.",
+      "principle": "LAY-05 and T08: organize visual weight and color roles; texture can coexist with simple composition.",
+      "reference_label": "E001 / E004 · color + visual weight",
+      "reference_url": "https://www.ibm.com/design/language/layout/tips-and-techniques/"
+    },
+    {
+      "id": "A02",
+      "number": 2,
+      "status": "keep",
+      "box": [
+        1280,
+        245,
+        305,
+        230
+      ],
+      "heading": [
+        "Repeated anchors"
+      ],
+      "body": [
+        "Left edges recur near x38;",
+        "the two top-right groups",
+        "share x498. These repeated",
+        "edges stabilize the irregular",
+        "image without forcing symmetry."
+      ],
+      "target": [
+        498,
+        32
+      ],
+      "route": [
+        [
+          1245,
+          322
+        ],
+        [
+          1210,
+          322
+        ],
+        [
+          1210,
+          202
+        ],
+        [
+          943,
+          202
+        ]
+      ],
+      "evidence": "S05 E001/E002/E003/E005/E006/E007/E009: manual shared-axis estimates, ±3 source pixels per edge.",
+      "principle": "LAY-04/07: use meaningful shared anchors; do not infer a hidden complete grid.",
+      "reference_label": "E001-E003 · alignment / LAY-04, 07",
+      "reference_url": "https://www.ibm.com/design/language/layout/tips-and-techniques/"
+    },
+    {
+      "id": "A03",
+      "number": 3,
+      "status": "keep",
+      "box": [
+        1280,
+        510,
+        305,
+        230
+      ],
+      "heading": [
+        "Copy follows the silhouette"
+      ],
+      "body": [
+        "The upper-right groups sit",
+        "above the arm in a pale, quiet",
+        "area. This gives small text",
+        "a calm background while the",
+        "chair holds the main emphasis."
+      ],
+      "target": [
+        683,
+        211
+      ],
+      "route": [
+        [
+          1245,
+          585
+        ],
+        [
+          1210,
+          585
+        ],
+        [
+          1210,
+          436
+        ]
+      ],
+      "evidence": "S05 E002/E003/E004: small explanatory groups occupy the upper-right pale area above the arm.",
+      "principle": "LAY-08: compose text around the actual subject and crop; recheck when the image changes.",
+      "reference_label": "E002 / E003 · image + text / LAY-08",
+      "reference_url": "https://www.ibm.com/design/language/layout/tips-and-techniques/"
+    },
+    {
+      "id": "A04",
+      "number": 4,
+      "status": "keep",
+      "box": [
+        55,
+        575,
+        310,
+        257
+      ],
+      "heading": [
+        "Oversized, yet open"
+      ],
+      "body": [
+        "The chair's bounding width is",
+        "about 95% of the page. Openings",
+        "between its parts preserve",
+        "pale space inside the silhouette.",
+        "A large image need not become",
+        "a solid rectangular mass."
+      ],
+      "target": [
+        89,
+        291
+      ],
+      "route": [
+        [
+          375,
+          650
+        ],
+        [
+          414,
+          650
+        ],
+        [
+          414,
+          516
+        ]
+      ],
+      "evidence": "S05 E004: manually estimated chair extent 700/735 ≈95% of page width; bounding extent includes background and is not occupied area.",
+      "principle": "LAY-05/06/08: inspect silhouette and internal voids as well as image dimensions.",
+      "reference_label": "E004 · silhouette / LAY-05, 06, 08",
+      "reference_url": "https://www.ibm.com/design/language/layout/tips-and-techniques/"
+    },
+    {
+      "id": "A05",
+      "number": 5,
+      "status": "keep",
+      "box": [
+        1280,
+        800,
+        305,
+        257
+      ],
+      "heading": [
+        "Headline + image:",
+        "one main composition"
+      ],
+      "body": [
+        "The heavy two-line title crosses",
+        "the chair and stays distinct in",
+        "this view. The object remains",
+        "recognizable around the words.",
+        "Preserve this strong partnership."
+      ],
+      "target": [
+        665,
+        677
+      ],
+      "route": [
+        [
+          1245,
+          875
+        ],
+        [
+          1210,
+          875
+        ],
+        [
+          1210,
+          902
+        ]
+      ],
+      "evidence": "S05 E004/E005/E006: large black headline overlaps the blue object; the chair silhouette remains recognizable.",
+      "principle": "LAY-01/08, T01: evaluate the shared hierarchy and robust display role; no measured attention sequence is asserted.",
+      "reference_label": "E004-E006 · hierarchy / LAY-01, 08",
+      "reference_url": "https://www.ibm.com/design/language/layout/tips-and-techniques/"
+    },
+    {
+      "id": "A06",
+      "number": 6,
+      "status": "refine",
+      "box": [
+        55,
+        920,
+        310,
+        230
+      ],
+      "heading": [
+        "Give small copy a quiet field"
+      ],
+      "body": [
+        "Small labels and the left footer",
+        "cross the blue object. Reflow",
+        "them into calmer areas; keep",
+        "the successful headline overlap.",
+        "Check at the intended size."
+      ],
+      "target": [
+        111,
+        744
+      ],
+      "route": [
+        [
+          375,
+          995
+        ],
+        [
+          414,
+          995
+        ],
+        [
+          414,
+          956
+        ],
+        [
+          556,
+          956
+        ]
+      ],
+      "evidence": "S05 E007/E008/E009, F01: small text crosses varying blue/background regions. No numerical contrast test or physical-size test was run.",
+      "principle": "LAY-08, T05: an overlay that works for large display type may be unsuitable for small reading text.",
+      "reference_label": "F01 · text role / LAY-08, T05",
+      "reference_url": "https://designsystem.digital.gov/components/typography/"
+    },
+    {
+      "id": "A07",
+      "number": 7,
+      "status": "refine",
+      "box": [
+        55,
+        1170,
+        310,
+        230
+      ],
+      "heading": [
+        "Refine footer word spacing"
+      ],
+      "body": [
+        "Expanded gaps are visible in",
+        "the left footer. Compare a",
+        "ragged-right version at the same",
+        "width, or tune justification.",
+        "Judge the spacing result."
+      ],
+      "target": [
+        123,
+        921
+      ],
+      "route": [
+        [
+          375,
+          1245
+        ],
+        [
+          414,
+          1245
+        ],
+        [
+          414,
+          1120
+        ],
+        [
+          568,
+          1120
+        ]
+      ],
+      "evidence": "S05 E009/E010, F02: uneven word gaps are visible; actual alignment settings are unknown. The proposed comparisons have not been rendered.",
+      "principle": "T02/03: assess actual paragraph texture; justification is not inherently wrong.",
+      "reference_label": "F02 · word spacing / T02, T03",
+      "reference_url": "https://practicaltypography.com/justified-text.html"
+    }
+  ],
+  "extra_text": [
+    {
+      "x": 1280,
+      "y": 1137,
+      "value": "READING THIS BOARD",
+      "size": 13,
+      "weight": true,
+      "fill": "#59636A"
+    },
+    {
+      "x": 1280,
+      "y": 1170,
+      "value": "Dark arrows: relationships to keep.",
+      "size": 17
+    },
+    {
+      "x": 1280,
+      "y": 1197,
+      "value": "Brown arrows: refinements to try.",
+      "size": 17
+    },
+    {
+      "x": 1280,
+      "y": 1224,
+      "value": "Dashed guides: estimated axes.",
+      "size": 17
+    },
+    {
+      "x": 1280,
+      "y": 1270,
+      "value": "Source links in the PDF / SVG",
+      "size": 17,
+      "weight": true
+    },
+    {
+      "x": 1280,
+      "y": 1297,
+      "value": "support the principles; they do",
+      "size": 17
+    },
+    {
+      "x": 1280,
+      "y": 1324,
+      "value": "not identify the poster's creator.",
+      "size": 17
+    }
+  ],
+  "footer": [
+    {
+      "x": 55,
+      "y": 1462,
+      "value": "ARTWORK SOURCE: User-supplied image, 735 × 1041 px. Creator and original URL not provided. Artwork preserved; annotations are separate.",
+      "size": 17
+    },
+    {
+      "x": 55,
+      "y": 1490,
+      "value": "METHOD: Visual inspection + manual coordinates (typical edge uncertainty ±3 source px). Effects are interpretations. Suggested changes are untested.",
+      "size": 17
+    },
+    {
+      "x": 55,
+      "y": 1521,
+      "value": "FOUNDATIONS: IBM Design Language - layout",
+      "size": 15,
+      "url": "https://www.ibm.com/design/language/layout/tips-and-techniques/"
+    },
+    {
+      "x": 510,
+      "y": 1521,
+      "value": "USWDS - typography",
+      "size": 15,
+      "url": "https://designsystem.digital.gov/components/typography/"
+    },
+    {
+      "x": 750,
+      "y": 1521,
+      "value": "Practical Typography - justification",
+      "size": 15,
+      "url": "https://practicaltypography.com/justified-text.html"
+    }
+  ]
+}

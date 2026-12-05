@@ -1,0 +1,14 @@
+interface:
+  display_name: Design Knowledge Extractor
+  short_description: Evaluate layouts and extract evidence-backed design rules
+  default_prompt: Use $design-knowledge-extractor to evaluate this design with sourced
+    principles, linked measurements, concrete corrections, and intentional exceptions.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,91 @@
+{
+  "capture_date": null,
+  "retrieved_date": "2026-12-05",
+  "representation": "presentation composite",
+  "source_notes": "This is an Awwwards presentation composite. Outer image padding and frame dimensions are not webpage CSS margins or a browser viewport. Regions were supplied after visual inspection; original capture date and CSS scale are unknown.",
+  "regions": [
+    {
+      "id": "E001",
+      "label": "presentation frame",
+      "box": {
+        "x": 107,
+        "y": 229,
+        "width": 1386,
+        "height": 744
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 5
+    },
+    {
+      "id": "E002",
+      "label": "CASA",
+      "box": {
+        "x": 139,
+        "y": 262,
+        "width": 520,
+        "height": 150
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 5
+    },
+    {
+      "id": "E003",
+      "label": "MOMO",
+      "box": {
+        "x": 844,
+        "y": 786,
+        "width": 615,
+        "height": 151
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 5
+    },
+    {
+      "id": "E004",
+      "label": "description",
+      "box": {
+        "x": 142,
+        "y": 830,
+        "width": 347,
+        "height": 58
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 5
+    },
+    {
+      "id": "E005",
+      "label": "call to action",
+      "box": {
+        "x": 143,
+        "y": 911,
+        "width": 90,
+        "height": 27
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 5
+    },
+    {
+      "id": "E006",
+      "label": "navigation",
+      "box": {
+        "x": 1175,
+        "y": 265,
+        "width": 283,
+        "height": 27
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 5
+    }
+  ],
+  "pairs": [
+    [
+      "E004",
+      "E005"
+    ],
+    [
+      "E002",
+      "E003"
+    ]
+  ],
+  "source_url": "https://assets.awwwards.com/awards/submissions/2026/10/6ace4642b9cc7142819411.png"
+}

@@ -1,0 +1,69 @@
+{
+  "capture_date": null,
+  "retrieved_date": "2026-12-05",
+  "regions": [
+    {
+      "id": "E001",
+      "label": "headline",
+      "box": {
+        "x": 158,
+        "y": 279,
+        "width": 792,
+        "height": 112
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4
+    },
+    {
+      "id": "E002",
+      "label": "supporting copy",
+      "box": {
+        "x": 160,
+        "y": 438,
+        "width": 510,
+        "height": 16
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4
+    },
+    {
+      "id": "E003",
+      "label": "visible product frame",
+      "box": {
+        "x": 140,
+        "y": 526,
+        "width": 1320,
+        "height": 474
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4,
+      "cropped_by_source": true,
+      "notes": "Bottom of product frame is cropped by the source image; box covers the visible portion only."
+    },
+    {
+      "id": "E004",
+      "label": "interior product logo",
+      "box": {
+        "x": 161,
+        "y": 547,
+        "width": 85,
+        "height": 22
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4
+    }
+  ],
+  "pairs": [
+    [
+      "E001",
+      "E002"
+    ],
+    [
+      "E001",
+      "E003"
+    ]
+  ],
+  "representation": "source screenshot with cropped product frame",
+  "source_notes": "Original screenshot retained byte-for-byte. Regions were supplied after visual inspection. CSS viewport, device scale, and original capture date are unknown.",
+  "source_url": "https://images.refero.design/styles/refero.design/image/eee18c0c-a85f-4a66-83f6-f9f38d284825.jpg"
+}

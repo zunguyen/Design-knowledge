@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "status": "measured-from-supplied-regions",
+  "recorded_at": "2026-12-05T06:18:33.705345+00:00",
+  "source": {
+    "file": "source.webp",
+    "url": null,
+    "sha256": "063cba9a1181e6e2b72615795c35110a9ce8b669a38f358449f210c2dbe3fcf4",
+    "width": 735,
+    "height": 1041,
+    "format": "WEBP",
+    "exif_orientation": 1,
+    "capture_date": null,
+    "retrieved_date": "2026-12-05",
+    "css_viewport": null,
+    "device_scale_factor": null,
+    "representation": "User-supplied poster image; original medium, intended output size, scale and author unknown",
+    "notes": "All coordinates refer to the supplied 735x1041 raster. Region boxes are reviewer estimates of visible content, not CSS boxes. No physical print scale, exact font, material, physical chair function, creator intent, or production method is established. The chair box contains substantial background and is not an occupied-area measurement.",
+    "relative_path": "source.webp"
+  },
+  "regions": [
+    {
+      "evidence_id": "E001",
+      "label": "Minimalism block",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 38,
+        "y": 42,
+        "width": 229,
+        "height": 60,
+        "left": 38,
+        "top": 42,
+        "right": 267,
+        "bottom": 102
+      },
+      "edge_uncertainty_px": 3,
+      "normalized": {
+        "x_percent": 5.2,
+        "y_percent": 4.0,
+        "width_percent": 31.2,
+        "height_percent": 5.8
+      },
+      "notes": "Heading and supporting text; left text anchor.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.webp",
+        "overlay": "overlay.svg#E001"
+      }
+    },
+    {
+      "evidence_id": "E002",
+      "label": "Clarity block",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 498,
+        "y": 42,
+        "width": 199,
+        "height": 60,
+        "left": 498,
+        "top": 42,
+        "right": 697,
+        "bottom": 102
+      },
+      "edge_uncertainty_px": 3,
+      "normalized": {
+        "x_percent": 67.8,
+        "y_percent": 4.0,
+        "width_percent": 27.1,
+        "height_percent": 5.8
+      },
+      "notes": "Shares top position with E001 and left anchor with E003.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.webp",
+        "overlay": "overlay.svg#E002"
+      }
+    },
+    {
+      "evidence_id": "E003",
+      "label": "Functionality block",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 498,
+        "y": 177,
+        "width": 181,
+        "height": 60,
+        "left": 498,
+        "top": 177,
+        "right": 679,
+        "bottom": 237
+      },
+      "edge_uncertainty_px": 3,
+      "normalized": {
+        "x_percent": 67.8,
+        "y_percent": 17.0,
+        "width_percent": 24.6,
+        "height_percent": 5.8
+      },
+      "notes": "Situated in a quiet area above the right arm.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.webp",
+        "overlay": "overlay.svg#E003"
+      }
+    },
+    {
+      "evidence_id": "E004",
+      "label": "Chair visible extent",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 26,
+        "y": 117,
+        "width": 700,
+        "height": 862,
+        "left": 26,
+        "top": 117,
+        "right": 726,
+        "bottom": 979
+      },
+      "edge_uncertainty_px": 3,
+      "normalized": {
+        "x_percent": 3.5,
+        "y_percent": 11.2,
+        "width_percent": 95.2,
+        "height_percent": 82.8
+      },
+      "notes": "Bounding extent of the object, including holes/background and title overlap; no alpha-mask or occupied-area measurement.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.webp",
+        "overlay": "overlay.svg#E004"
+      }
+    },
+    {
+      "evidence_id": "E005",
+      "label": "Headline first line",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 38,
+        "y": 532,
+        "width": 560,
+        "height": 82,
+        "left": 38,
+        "top": 532,
+        "right": 598,
+        "bottom": 614
+      },
+      "edge_uncertainty_px": 3,
+      "normalized": {
+        "x_percent": 5.2,
+        "y_percent": 51.1,
+        "width_percent": 76.2,
+        "height_percent": 7.9
+      },
+      "notes": "The Power; approximate visible ink extent, not font size.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.webp",
+        "overlay": "overlay.svg#E005"
+      }
+    },
+    {
+      "evidence_id": "E006",
+      "label": "Headline second line",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 38,
+        "y": 620,
+        "width": 660,
+        "height": 103,
+        "left": 38,
+        "top": 620,
+        "right": 698,
+        "bottom": 723
+      },
+      "edge_uncertainty_px": 3,
+      "normalized": {
+        "x_percent": 5.2,
+        "y_percent": 59.6,
+        "width_percent": 89.8,
+        "height_percent": 9.9
+      },
+      "notes": "of Simplicity; includes descender region, not font size.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.webp",
+        "overlay": "overlay.svg#E006"
+      }
+    },
+    {
+      "evidence_id": "E007",
+      "label": "Left supporting label",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 38,
+        "y": 749,
+        "width": 103,
+        "height": 29,
+        "left": 38,
+        "top": 749,
+        "right": 141,
+        "bottom": 778
+      },
+      "edge_uncertainty_px": 3,
+      "normalized": {
+        "x_percent": 5.2,
+        "y_percent": 72.0,
+        "width_percent": 14.0,
+        "height_percent": 2.8
+      },
+      "notes": "Partially crosses a blue leg in the supplied image.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.webp",
+        "overlay": "overlay.svg#E007"
+      }
+    },
+    {
+      "evidence_id": "E008",
+      "label": "Right supporting label",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 585,
+        "y": 749,
+        "width": 111,
+        "height": 29,
+        "left": 585,
+        "top": 749,
+        "right": 696,
+        "bottom": 778
+      },
+      "edge_uncertainty_px": 3,
+      "normalized": {
+        "x_percent": 79.6,
+        "y_percent": 72.0,
+        "width_percent": 15.1,
+        "height_percent": 2.8
+      },
+      "notes": "Partially crosses the right blue leg.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.webp",
+        "overlay": "overlay.svg#E008"
+      }
+    },
+    {
+      "evidence_id": "E009",
+      "label": "Left footer paragraph",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 38,
+        "y": 925,
+        "width": 229,
+        "height": 77,
+        "left": 38,
+        "top": 925,
+        "right": 267,
+        "bottom": 1002
+      },
+      "edge_uncertainty_px": 3,
+      "normalized": {
+        "x_percent": 5.2,
+        "y_percent": 88.9,
+        "width_percent": 31.2,
+        "height_percent": 7.4
+      },
+      "notes": "Right-hand portion crosses a blue leg; word spaces vary visibly.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.webp",
+        "overlay": "overlay.svg#E009"
+      }
+    },
+    {
+      "evidence_id": "E010",
+      "label": "Right footer paragraph",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 427,
+        "y": 925,
+        "width": 271,
+        "height": 64,
+        "left": 427,
+        "top": 925,
+        "right": 698,
+        "bottom": 989
+      },
+      "edge_uncertainty_px": 3,
+      "normalized": {
+        "x_percent": 58.1,
+        "y_percent": 88.9,
+        "width_percent": 36.9,
+        "height_percent": 6.1
+      },
+      "notes": "Shares top row and right outer anchor with left/footer layout; ragged last line; word spaces vary visibly.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.webp",
+        "overlay": "overlay.svg#E010"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "evidence_id": "R001",
+      "elements": [
+        "E001",
+        "E002"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 460,
+      "signed_vertical_gap_b_after_a": -60,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "horizontal",
+        "from": "a.right",
+        "to": "b.left",
+        "value": 231
+      },
+      "edge_difference_uncertainty_px": 6,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E001",
+        "overlay.svg#E002"
+      ]
+    },
+    {
+      "evidence_id": "R002",
+      "elements": [
+        "E002",
+        "E003"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 0,
+      "signed_vertical_gap_b_after_a": 75,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "vertical",
+        "from": "a.bottom",
+        "to": "b.top",
+        "value": 75
+      },
+      "edge_difference_uncertainty_px": 6,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E002",
+        "overlay.svg#E003"
+      ]
+    },
+    {
+      "evidence_id": "R003",
+      "elements": [
+        "E005",
+        "E006"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 0,
+      "signed_vertical_gap_b_after_a": 6,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "vertical",
+        "from": "a.bottom",
+        "to": "b.top",
+        "value": 6
+      },
+      "edge_difference_uncertainty_px": 6,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E005",
+        "overlay.svg#E006"
+      ]
+    },
+    {
+      "evidence_id": "R004",
+      "elements": [
+        "E006",
+        "E007"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 0,
+      "signed_vertical_gap_b_after_a": 26,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "vertical",
+        "from": "a.bottom",
+        "to": "b.top",
+        "value": 26
+      },
+      "edge_difference_uncertainty_px": 6,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E006",
+        "overlay.svg#E007"
+      ]
+    },
+    {
+      "evidence_id": "R005",
+      "elements": [
+        "E007",
+        "E008"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 547,
+      "signed_vertical_gap_b_after_a": -29,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "horizontal",
+        "from": "a.right",
+        "to": "b.left",
+        "value": 444
+      },
+      "edge_difference_uncertainty_px": 6,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E007",
+        "overlay.svg#E008"
+      ]
+    },
+    {
+      "evidence_id": "R006",
+      "elements": [
+        "E009",
+        "E010"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 389,
+      "signed_vertical_gap_b_after_a": -77,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "horizontal",
+        "from": "a.right",
+        "to": "b.left",
+        "value": 160
+      },
+      "edge_difference_uncertainty_px": 6,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E009",
+        "overlay.svg#E010"
+      ]
+    }
+  ],
+  "limits": [
+    "Regions were supplied by a reviewer; boundaries were not detected automatically.",
+    "Image pixels must not be treated as CSS pixels without a verified scale.",
+    "Normalized positions refer to this image, including its crop, not the full original page.",
+    "Uncertainty is a reviewer estimate per edge, not a statistical confidence interval.",
+    "The original image is read only. The SVG is a separate annotation diagram."
+  ]
+}

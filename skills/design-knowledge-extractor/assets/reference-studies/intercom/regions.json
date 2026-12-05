@@ -1,0 +1,149 @@
+{
+  "capture_date": null,
+  "retrieved_date": "2026-12-05",
+  "representation": "source screenshot with cropped product frame",
+  "source_notes": "Original screenshot retained byte-for-byte. Regions were supplied after visual inspection. CSS viewport, device scale, and original capture date are unknown.",
+  "regions": [
+    {
+      "id": "E001",
+      "label": "headline",
+      "box": {
+        "x": 16,
+        "y": 168,
+        "width": 1047,
+        "height": 142
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4
+    },
+    {
+      "id": "E002",
+      "label": "supporting copy",
+      "box": {
+        "x": 1203,
+        "y": 179,
+        "width": 381,
+        "height": 83
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4
+    },
+    {
+      "id": "E003",
+      "label": "actions",
+      "box": {
+        "x": 1204,
+        "y": 281,
+        "width": 242,
+        "height": 41
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4
+    },
+    {
+      "id": "E004",
+      "label": "first image",
+      "box": {
+        "x": 16,
+        "y": 444,
+        "width": 106,
+        "height": 133
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4
+    },
+    {
+      "id": "E005",
+      "label": "second image",
+      "box": {
+        "x": 252,
+        "y": 410,
+        "width": 147,
+        "height": 202
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4
+    },
+    {
+      "id": "E006",
+      "label": "horizon image",
+      "box": {
+        "x": 529,
+        "y": 444,
+        "width": 201,
+        "height": 133
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4
+    },
+    {
+      "id": "E007",
+      "label": "face image",
+      "box": {
+        "x": 860,
+        "y": 409,
+        "width": 155,
+        "height": 204
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4
+    },
+    {
+      "id": "E008",
+      "label": "silhouette",
+      "box": {
+        "x": 1152,
+        "y": 382,
+        "width": 187,
+        "height": 270
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4
+    },
+    {
+      "id": "E009",
+      "label": "final image",
+      "box": {
+        "x": 1477,
+        "y": 444,
+        "width": 107,
+        "height": 133
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4
+    },
+    {
+      "id": "E010",
+      "label": "visible product frame",
+      "box": {
+        "x": 146,
+        "y": 763,
+        "width": 1308,
+        "height": 237
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 4,
+      "cropped_by_source": true,
+      "notes": "Product frame extends below the source image. This box measures only its visible portion."
+    }
+  ],
+  "pairs": [
+    [
+      "E002",
+      "E003"
+    ],
+    [
+      "E001",
+      "E002"
+    ],
+    [
+      "E004",
+      "E005"
+    ],
+    [
+      "E006",
+      "E007"
+    ]
+  ],
+  "source_url": "https://images.refero.design/styles/refero.design/image/1207c4cb-3427-497d-86a3-5b1414d8ed25.jpg"
+}

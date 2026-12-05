@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "status": "measured-from-supplied-regions",
+  "recorded_at": "2026-12-05T04:33:48.859094+00:00",
+  "source": {
+    "file": "source.jpg",
+    "url": "https://images.refero.design/styles/refero.design/image/1207c4cb-3427-497d-86a3-5b1414d8ed25.jpg",
+    "sha256": "ee02137dc9d658ee67838e9f5d1f9dce73f8bf772940f5319b0e6659d3ba6140",
+    "width": 1600,
+    "height": 1000,
+    "format": "JPEG",
+    "exif_orientation": 1,
+    "capture_date": null,
+    "retrieved_date": "2026-12-05",
+    "css_viewport": null,
+    "device_scale_factor": null,
+    "representation": "source screenshot with cropped product frame",
+    "notes": "Original screenshot retained byte-for-byte. Regions were supplied after visual inspection. CSS viewport, device scale, and original capture date are unknown.",
+    "relative_path": "source.jpg"
+  },
+  "regions": [
+    {
+      "evidence_id": "E001",
+      "label": "headline",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 16,
+        "y": 168,
+        "width": 1047,
+        "height": 142,
+        "left": 16,
+        "top": 168,
+        "right": 1063,
+        "bottom": 310
+      },
+      "edge_uncertainty_px": 4,
+      "normalized": {
+        "x_percent": 1.0,
+        "y_percent": 16.8,
+        "width_percent": 65.4,
+        "height_percent": 14.2
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpg",
+        "overlay": "overlay.svg#E001"
+      }
+    },
+    {
+      "evidence_id": "E002",
+      "label": "supporting copy",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 1203,
+        "y": 179,
+        "width": 381,
+        "height": 83,
+        "left": 1203,
+        "top": 179,
+        "right": 1584,
+        "bottom": 262
+      },
+      "edge_uncertainty_px": 4,
+      "normalized": {
+        "x_percent": 75.2,
+        "y_percent": 17.9,
+        "width_percent": 23.8,
+        "height_percent": 8.3
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpg",
+        "overlay": "overlay.svg#E002"
+      }
+    },
+    {
+      "evidence_id": "E003",
+      "label": "actions",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 1204,
+        "y": 281,
+        "width": 242,
+        "height": 41,
+        "left": 1204,
+        "top": 281,
+        "right": 1446,
+        "bottom": 322
+      },
+      "edge_uncertainty_px": 4,
+      "normalized": {
+        "x_percent": 75.2,
+        "y_percent": 28.1,
+        "width_percent": 15.1,
+        "height_percent": 4.1
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpg",
+        "overlay": "overlay.svg#E003"
+      }
+    },
+    {
+      "evidence_id": "E004",
+      "label": "first image",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 16,
+        "y": 444,
+        "width": 106,
+        "height": 133,
+        "left": 16,
+        "top": 444,
+        "right": 122,
+        "bottom": 577
+      },
+      "edge_uncertainty_px": 4,
+      "normalized": {
+        "x_percent": 1.0,
+        "y_percent": 44.4,
+        "width_percent": 6.6,
+        "height_percent": 13.3
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpg",
+        "overlay": "overlay.svg#E004"
+      }
+    },
+    {
+      "evidence_id": "E005",
+      "label": "second image",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 252,
+        "y": 410,
+        "width": 147,
+        "height": 202,
+        "left": 252,
+        "top": 410,
+        "right": 399,
+        "bottom": 612
+      },
+      "edge_uncertainty_px": 4,
+      "normalized": {
+        "x_percent": 15.8,
+        "y_percent": 41.0,
+        "width_percent": 9.2,
+        "height_percent": 20.2
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpg",
+        "overlay": "overlay.svg#E005"
+      }
+    },
+    {
+      "evidence_id": "E006",
+      "label": "horizon image",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 529,
+        "y": 444,
+        "width": 201,
+        "height": 133,
+        "left": 529,
+        "top": 444,
+        "right": 730,
+        "bottom": 577
+      },
+      "edge_uncertainty_px": 4,
+      "normalized": {
+        "x_percent": 33.1,
+        "y_percent": 44.4,
+        "width_percent": 12.6,
+        "height_percent": 13.3
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpg",
+        "overlay": "overlay.svg#E006"
+      }
+    },
+    {
+      "evidence_id": "E007",
+      "label": "face image",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 860,
+        "y": 409,
+        "width": 155,
+        "height": 204,
+        "left": 860,
+        "top": 409,
+        "right": 1015,
+        "bottom": 613
+      },
+      "edge_uncertainty_px": 4,
+      "normalized": {
+        "x_percent": 53.8,
+        "y_percent": 40.9,
+        "width_percent": 9.7,
+        "height_percent": 20.4
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpg",
+        "overlay": "overlay.svg#E007"
+      }
+    },
+    {
+      "evidence_id": "E008",
+      "label": "silhouette",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 1152,
+        "y": 382,
+        "width": 187,
+        "height": 270,
+        "left": 1152,
+        "top": 382,
+        "right": 1339,
+        "bottom": 652
+      },
+      "edge_uncertainty_px": 4,
+      "normalized": {
+        "x_percent": 72.0,
+        "y_percent": 38.2,
+        "width_percent": 11.7,
+        "height_percent": 27.0
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpg",
+        "overlay": "overlay.svg#E008"
+      }
+    },
+    {
+      "evidence_id": "E009",
+      "label": "final image",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 1477,
+        "y": 444,
+        "width": 107,
+        "height": 133,
+        "left": 1477,
+        "top": 444,
+        "right": 1584,
+        "bottom": 577
+      },
+      "edge_uncertainty_px": 4,
+      "normalized": {
+        "x_percent": 92.3,
+        "y_percent": 44.4,
+        "width_percent": 6.7,
+        "height_percent": 13.3
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpg",
+        "overlay": "overlay.svg#E009"
+      }
+    },
+    {
+      "evidence_id": "E010",
+      "label": "visible product frame",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 146,
+        "y": 763,
+        "width": 1308,
+        "height": 237,
+        "left": 146,
+        "top": 763,
+        "right": 1454,
+        "bottom": 1000
+      },
+      "edge_uncertainty_px": 4,
+      "normalized": {
+        "x_percent": 9.1,
+        "y_percent": 76.3,
+        "width_percent": 81.8,
+        "height_percent": 23.7
+      },
+      "notes": "Product frame extends below the source image. This box measures only its visible portion.",
+      "cropped_by_source": true,
+      "artifact_links": {
+        "source_image": "source.jpg",
+        "overlay": "overlay.svg#E010"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "evidence_id": "R001",
+      "elements": [
+        "E002",
+        "E003"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 1,
+      "signed_vertical_gap_b_after_a": 19,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "vertical",
+        "from": "a.bottom",
+        "to": "b.top",
+        "value": 19
+      },
+      "edge_difference_uncertainty_px": 8,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E002",
+        "overlay.svg#E003"
+      ]
+    },
+    {
+      "evidence_id": "R002",
+      "elements": [
+        "E001",
+        "E002"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 1187,
+      "signed_vertical_gap_b_after_a": -131,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "horizontal",
+        "from": "a.right",
+        "to": "b.left",
+        "value": 140
+      },
+      "edge_difference_uncertainty_px": 8,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E001",
+        "overlay.svg#E002"
+      ]
+    },
+    {
+      "evidence_id": "R003",
+      "elements": [
+        "E004",
+        "E005"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 236,
+      "signed_vertical_gap_b_after_a": -167,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "horizontal",
+        "from": "a.right",
+        "to": "b.left",
+        "value": 130
+      },
+      "edge_difference_uncertainty_px": 8,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E004",
+        "overlay.svg#E005"
+      ]
+    },
+    {
+      "evidence_id": "R004",
+      "elements": [
+        "E006",
+        "E007"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 331,
+      "signed_vertical_gap_b_after_a": -168,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "horizontal",
+        "from": "a.right",
+        "to": "b.left",
+        "value": 130
+      },
+      "edge_difference_uncertainty_px": 8,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E006",
+        "overlay.svg#E007"
+      ]
+    }
+  ],
+  "limits": [
+    "Regions were supplied by a reviewer; boundaries were not detected automatically.",
+    "Image pixels must not be treated as CSS pixels without a verified scale.",
+    "Normalized positions refer to this image, including its crop, not the full original page.",
+    "Uncertainty is a reviewer estimate per edge, not a statistical confidence interval.",
+    "The original image is read only. The SVG is a separate annotation diagram."
+  ]
+}

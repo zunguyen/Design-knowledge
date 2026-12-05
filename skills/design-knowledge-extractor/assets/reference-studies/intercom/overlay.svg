@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<title>Reviewer-estimated regions in original image pixels</title>
+<desc>Transparent annotation diagram. Keep with the original, unmodified source image and measurements JSON.</desc>
+<g id="E001"><rect x="16" y="168" width="1047" height="142" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="19" y="162" font-family="sans-serif" font-size="14" fill="#b54735">E001 headline</text></g>
+<g id="E002"><rect x="1203" y="179" width="381" height="83" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="1206" y="173" font-family="sans-serif" font-size="14" fill="#b54735">E002 supporting copy</text></g>
+<g id="E003"><rect x="1204" y="281" width="242" height="41" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="1207" y="275" font-family="sans-serif" font-size="14" fill="#b54735">E003 actions</text></g>
+<g id="E004"><rect x="16" y="444" width="106" height="133" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="19" y="438" font-family="sans-serif" font-size="14" fill="#b54735">E004 first image</text></g>
+<g id="E005"><rect x="252" y="410" width="147" height="202" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="255" y="404" font-family="sans-serif" font-size="14" fill="#b54735">E005 second image</text></g>
+<g id="E006"><rect x="529" y="444" width="201" height="133" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="532" y="438" font-family="sans-serif" font-size="14" fill="#b54735">E006 horizon image</text></g>
+<g id="E007"><rect x="860" y="409" width="155" height="204" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="863" y="403" font-family="sans-serif" font-size="14" fill="#b54735">E007 face image</text></g>
+<g id="E008"><rect x="1152" y="382" width="187" height="270" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="1155" y="376" font-family="sans-serif" font-size="14" fill="#b54735">E008 silhouette</text></g>
+<g id="E009"><rect x="1477" y="444" width="107" height="133" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="1480" y="438" font-family="sans-serif" font-size="14" fill="#b54735">E009 final image</text></g>
+<g id="E010"><rect x="146" y="763" width="1308" height="237" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="149" y="757" font-family="sans-serif" font-size="14" fill="#b54735">E010 visible product frame</text></g>
+<g id="R001" stroke="#386f87" stroke-width="1.5" fill="none"><path d="M1211 262H1221 M1216 262V281 M1211 281H1221"/></g>
+<text x="1226" y="276.5" font-family="sans-serif" font-size="13" fill="#386f87">R001: 19 image px ±8</text>
+<g id="R002" stroke="#386f87" stroke-width="1.5" fill="none"><path d="M1063 186V196 M1063 191H1203 M1203 186V196"/></g>
+<text x="1068" y="211" font-family="sans-serif" font-size="13" fill="#386f87">R002: 140 image px ±8</text>
+<g id="R003" stroke="#386f87" stroke-width="1.5" fill="none"><path d="M122 451V461 M122 456H252 M252 451V461"/></g>
+<text x="127" y="476" font-family="sans-serif" font-size="13" fill="#386f87">R003: 130 image px ±8</text>
+<g id="R004" stroke="#386f87" stroke-width="1.5" fill="none"><path d="M730 451V461 M730 456H860 M860 451V461"/></g>
+<text x="735" y="476" font-family="sans-serif" font-size="13" fill="#386f87">R004: 130 image px ±8</text>
+</svg>

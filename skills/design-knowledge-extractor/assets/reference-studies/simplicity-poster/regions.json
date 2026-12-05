@@ -1,0 +1,164 @@
+{
+  "capture_date": null,
+  "retrieved_date": "2026-12-05",
+  "representation": "User-supplied poster image; original medium, intended output size, scale and author unknown",
+  "source_notes": "All coordinates refer to the supplied 735x1041 raster. Region boxes are reviewer estimates of visible content, not CSS boxes. No physical print scale, exact font, material, physical chair function, creator intent, or production method is established. The chair box contains substantial background and is not an occupied-area measurement.",
+  "regions": [
+    {
+      "id": "E001",
+      "label": "Minimalism block",
+      "box": {
+        "x": 38,
+        "y": 42,
+        "width": 229,
+        "height": 60
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 3,
+      "notes": "Heading and supporting text; left text anchor."
+    },
+    {
+      "id": "E002",
+      "label": "Clarity block",
+      "box": {
+        "x": 498,
+        "y": 42,
+        "width": 199,
+        "height": 60
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 3,
+      "notes": "Shares top position with E001 and left anchor with E003."
+    },
+    {
+      "id": "E003",
+      "label": "Functionality block",
+      "box": {
+        "x": 498,
+        "y": 177,
+        "width": 181,
+        "height": 60
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 3,
+      "notes": "Situated in a quiet area above the right arm."
+    },
+    {
+      "id": "E004",
+      "label": "Chair visible extent",
+      "box": {
+        "x": 26,
+        "y": 117,
+        "width": 700,
+        "height": 862
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 3,
+      "notes": "Bounding extent of the object, including holes/background and title overlap; no alpha-mask or occupied-area measurement."
+    },
+    {
+      "id": "E005",
+      "label": "Headline first line",
+      "box": {
+        "x": 38,
+        "y": 532,
+        "width": 560,
+        "height": 82
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 3,
+      "notes": "The Power; approximate visible ink extent, not font size."
+    },
+    {
+      "id": "E006",
+      "label": "Headline second line",
+      "box": {
+        "x": 38,
+        "y": 620,
+        "width": 660,
+        "height": 103
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 3,
+      "notes": "of Simplicity; includes descender region, not font size."
+    },
+    {
+      "id": "E007",
+      "label": "Left supporting label",
+      "box": {
+        "x": 38,
+        "y": 749,
+        "width": 103,
+        "height": 29
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 3,
+      "notes": "Partially crosses a blue leg in the supplied image."
+    },
+    {
+      "id": "E008",
+      "label": "Right supporting label",
+      "box": {
+        "x": 585,
+        "y": 749,
+        "width": 111,
+        "height": 29
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 3,
+      "notes": "Partially crosses the right blue leg."
+    },
+    {
+      "id": "E009",
+      "label": "Left footer paragraph",
+      "box": {
+        "x": 38,
+        "y": 925,
+        "width": 229,
+        "height": 77
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 3,
+      "notes": "Right-hand portion crosses a blue leg; word spaces vary visibly."
+    },
+    {
+      "id": "E010",
+      "label": "Right footer paragraph",
+      "box": {
+        "x": 427,
+        "y": 925,
+        "width": 271,
+        "height": 64
+      },
+      "method": "manual-estimate",
+      "uncertainty_px": 3,
+      "notes": "Shares top row and right outer anchor with left/footer layout; ragged last line; word spaces vary visibly."
+    }
+  ],
+  "pairs": [
+    [
+      "E001",
+      "E002"
+    ],
+    [
+      "E002",
+      "E003"
+    ],
+    [
+      "E005",
+      "E006"
+    ],
+    [
+      "E006",
+      "E007"
+    ],
+    [
+      "E007",
+      "E008"
+    ],
+    [
+      "E009",
+      "E010"
+    ]
+  ]
+}

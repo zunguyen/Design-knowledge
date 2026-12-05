@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<title>Reviewer-estimated regions in original image pixels</title>
+<desc>Transparent annotation diagram. Keep with the original, unmodified source image and measurements JSON.</desc>
+<g id="E001"><rect x="158" y="279" width="792" height="112" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="161" y="273" font-family="sans-serif" font-size="14" fill="#b54735">E001 headline</text></g>
+<g id="E002"><rect x="160" y="438" width="510" height="16" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="163" y="432" font-family="sans-serif" font-size="14" fill="#b54735">E002 supporting copy</text></g>
+<g id="E003"><rect x="140" y="526" width="1320" height="474" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="143" y="520" font-family="sans-serif" font-size="14" fill="#b54735">E003 visible product frame</text></g>
+<g id="E004"><rect x="161" y="547" width="85" height="22" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="164" y="541" font-family="sans-serif" font-size="14" fill="#b54735">E004 interior product logo</text></g>
+<g id="R001" stroke="#386f87" stroke-width="1.5" fill="none"><path d="M167 391H177 M172 391V438 M167 438H177"/></g>
+<text x="182" y="419.5" font-family="sans-serif" font-size="13" fill="#386f87">R001: 47 image px ±8</text>
+<g id="R002" stroke="#386f87" stroke-width="1.5" fill="none"><path d="M165 391H175 M170 391V526 M165 526H175"/></g>
+<text x="180" y="463.5" font-family="sans-serif" font-size="13" fill="#386f87">R002: 135 image px ±8</text>
+</svg>

@@ -1,0 +1,61 @@
+{
+  "created_date": "2026-12-05",
+  "format": "Original SVG compositions rendered through sharp. Static layout variants, not browser captures.",
+  "files": [
+    {
+      "file": "brief.json",
+      "sha256": "85875f35a4cd55c9ba9b5da4783bac69b68d3ebd87f93823083a334ed007a8e1",
+      "bytes": 676
+    },
+    {
+      "file": "case-a-narrow.png",
+      "sha256": "294ca503c9ed1670b1262e80359028bde3093517f0e3e81dc1e0335cd6aaa8eb",
+      "bytes": 49032
+    },
+    {
+      "file": "case-a-narrow.svg",
+      "sha256": "4ca270157ef0239b8c78f3761f856252717db804a5162078ced2e166fa34ea93",
+      "bytes": 4031
+    },
+    {
+      "file": "case-a-wide.png",
+      "sha256": "00587d27c2e5c70085b5accbaa1505d2d79fae0a59433b5878e8a64419e6dff3",
+      "bytes": 100922
+    },
+    {
+      "file": "case-a-wide.svg",
+      "sha256": "3abf31effc93ca54ea031ab1cf111e262481d5e98e7c3bef55fddb0d6828b11d",
+      "bytes": 4031
+    },
+    {
+      "file": "case-b-narrow.png",
+      "sha256": "6ab41084ffdef69eebd3bc270793b246e06fc499769de1bbda51d460271c4540",
+      "bytes": 91913
+    },
+    {
+      "file": "case-b-narrow.svg",
+      "sha256": "5f69ea047c7aded6b7a99fc2b8be5a339e91bd645ecf76e7ef1aaf5fa2e32e32",
+      "bytes": 5580
+    },
+    {
+      "file": "case-b-wide.png",
+      "sha256": "856d4381900279dd8e808493322265502e438bf21b56e633d3b30ffee6b21e51",
+      "bytes": 117344
+    },
+    {
+      "file": "case-b-wide.svg",
+      "sha256": "2d730e138761b264999b7edf0c3f8eb712a4a9ba315cc015229165743a206b8f",
+      "bytes": 4436
+    },
+    {
+      "file": "case-c-wide.png",
+      "sha256": "0164d853dae57d5e4c54034d3feb8916a34fc3a0d6eed2c593c345095a41398b",
+      "bytes": 74691
+    },
+    {
+      "file": "case-c-wide.svg",
+      "sha256": "a19b451158d8a56cd0dca168cc371db5d07d38f4932de796bd98fefa24f301f1",
+      "bytes": 6541
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "status": "measured-from-supplied-regions",
+  "recorded_at": "2026-12-05T04:33:48.990243+00:00",
+  "source": {
+    "file": "source.png",
+    "url": "https://assets.awwwards.com/awards/submissions/2026/10/6ace4642b9cc7142819411.png",
+    "sha256": "1e70df94cced0c1a7493853a97897416f77c1c87448438c1e3210916cd96ac37",
+    "width": 1600,
+    "height": 1200,
+    "format": "PNG",
+    "exif_orientation": 1,
+    "capture_date": null,
+    "retrieved_date": "2026-12-05",
+    "css_viewport": null,
+    "device_scale_factor": null,
+    "representation": "presentation composite",
+    "notes": "This is an Awwwards presentation composite. Outer image padding and frame dimensions are not webpage CSS margins or a browser viewport. Regions were supplied after visual inspection; original capture date and CSS scale are unknown.",
+    "relative_path": "source.png"
+  },
+  "regions": [
+    {
+      "evidence_id": "E001",
+      "label": "presentation frame",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 107,
+        "y": 229,
+        "width": 1386,
+        "height": 744,
+        "left": 107,
+        "top": 229,
+        "right": 1493,
+        "bottom": 973
+      },
+      "edge_uncertainty_px": 5,
+      "normalized": {
+        "x_percent": 6.7,
+        "y_percent": 19.1,
+        "width_percent": 86.6,
+        "height_percent": 62.0
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.png",
+        "overlay": "overlay.svg#E001"
+      }
+    },
+    {
+      "evidence_id": "E002",
+      "label": "CASA",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 139,
+        "y": 262,
+        "width": 520,
+        "height": 150,
+        "left": 139,
+        "top": 262,
+        "right": 659,
+        "bottom": 412
+      },
+      "edge_uncertainty_px": 5,
+      "normalized": {
+        "x_percent": 8.7,
+        "y_percent": 21.8,
+        "width_percent": 32.5,
+        "height_percent": 12.5
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.png",
+        "overlay": "overlay.svg#E002"
+      }
+    },
+    {
+      "evidence_id": "E003",
+      "label": "MOMO",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 844,
+        "y": 786,
+        "width": 615,
+        "height": 151,
+        "left": 844,
+        "top": 786,
+        "right": 1459,
+        "bottom": 937
+      },
+      "edge_uncertainty_px": 5,
+      "normalized": {
+        "x_percent": 52.8,
+        "y_percent": 65.5,
+        "width_percent": 38.4,
+        "height_percent": 12.6
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.png",
+        "overlay": "overlay.svg#E003"
+      }
+    },
+    {
+      "evidence_id": "E004",
+      "label": "description",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 142,
+        "y": 830,
+        "width": 347,
+        "height": 58,
+        "left": 142,
+        "top": 830,
+        "right": 489,
+        "bottom": 888
+      },
+      "edge_uncertainty_px": 5,
+      "normalized": {
+        "x_percent": 8.9,
+        "y_percent": 69.2,
+        "width_percent": 21.7,
+        "height_percent": 4.8
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.png",
+        "overlay": "overlay.svg#E004"
+      }
+    },
+    {
+      "evidence_id": "E005",
+      "label": "call to action",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 143,
+        "y": 911,
+        "width": 90,
+        "height": 27,
+        "left": 143,
+        "top": 911,
+        "right": 233,
+        "bottom": 938
+      },
+      "edge_uncertainty_px": 5,
+      "normalized": {
+        "x_percent": 8.9,
+        "y_percent": 75.9,
+        "width_percent": 5.6,
+        "height_percent": 2.2
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.png",
+        "overlay": "overlay.svg#E005"
+      }
+    },
+    {
+      "evidence_id": "E006",
+      "label": "navigation",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 1175,
+        "y": 265,
+        "width": 283,
+        "height": 27,
+        "left": 1175,
+        "top": 265,
+        "right": 1458,
+        "bottom": 292
+      },
+      "edge_uncertainty_px": 5,
+      "normalized": {
+        "x_percent": 73.4,
+        "y_percent": 22.1,
+        "width_percent": 17.7,
+        "height_percent": 2.2
+      },
+      "notes": "",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.png",
+        "overlay": "overlay.svg#E006"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "evidence_id": "R001",
+      "elements": [
+        "E004",
+        "E005"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 1,
+      "signed_vertical_gap_b_after_a": 23,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "vertical",
+        "from": "a.bottom",
+        "to": "b.top",
+        "value": 23
+      },
+      "edge_difference_uncertainty_px": 10,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E004",
+        "overlay.svg#E005"
+      ]
+    },
+    {
+      "evidence_id": "R002",
+      "elements": [
+        "E002",
+        "E003"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 705,
+      "signed_vertical_gap_b_after_a": 374,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": null,
+      "edge_difference_uncertainty_px": 10,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E002",
+        "overlay.svg#E003"
+      ]
+    }
+  ],
+  "limits": [
+    "Regions were supplied by a reviewer; boundaries were not detected automatically.",
+    "Image pixels must not be treated as CSS pixels without a verified scale.",
+    "Normalized positions refer to this image, including its crop, not the full original page.",
+    "Uncertainty is a reviewer estimate per edge, not a statistical confidence interval.",
+    "The original image is read only. The SVG is a separate annotation diagram."
+  ]
+}

@@ -1,0 +1,42 @@
+# Independent visual review
+
+**Decision:** Prefer editorial B for the supplied reading task. A needs correction before its narrow composition is usable. Preserve C's independent metric cards and stable comparison table; no material visual defect in that arrangement is established by the supplied wide image.
+
+## Scope and evidence
+
+Reviewed on 2026-12-05. The brief identifies A/B as a public-courtyard essay and C as a group-comparison overview whose top cards are independently movable. Audience detail, capture date, device scale, browser state, and an accessibility conformance target were not supplied.
+
+I read `SKILL.md`, the brief, and the layout, typography, editorial, evaluation, evidence, measurement, and review/transfer knowledge files. I inspected these **actual PNG images with `view_image`**, before reading their corresponding SVG attributes:
+
+| Evidence | File viewed | Native image dimensions |
+|---|---|---|
+| E01 | [case-a-wide.png](../assets/cases/case-a-wide.png) | 1200 × 840 image px |
+| E02 | [case-a-narrow.png](../assets/cases/case-a-narrow.png) | 360 × 1320 image px |
+| E03 | [case-b-wide.png](../assets/cases/case-b-wide.png) | 1200 × 840 image px |
+| E04 | [case-b-narrow.png](../assets/cases/case-b-narrow.png) | 360 × 1320 image px |
+| E05 | [case-c-wide.png](../assets/cases/case-c-wide.png) | 1200 × 840 image px |
+
+The links above resolve to the bundled evaluation artifacts. File links were made portable after the review; its findings were retained. Image dimensions were checked with Pillow. The five same-named `.svg` files supplied authored geometry, colors, type sizes, baselines, and line strings after visual inspection. They are **static compositions**, not browser captures. SVG units below describe authored values, not measured CSS pixels. I did not read evaluation history, creation rationale, or other agents' notes.
+
+## Relationships to preserve
+
+- **A and B's wide opening:** The large two-line serif title, restrained publication label, aligned left text edges, and separate architectural figure establish a clear essay opener. The asymmetry is coherent; it does not need centering or additional cards. This is a craft interpretation supported by E01/E03, using LAY-01, LAY-04, LAY-05, and T01.
+- **B's reading hierarchy:** The darker description, stronger section heading, and narrower paragraph distinguish introduction from sustained reading. B's wide body has 52–66 characters per authored line, with 18-unit type and 29-unit baseline increments. The narrow variant shows the title, description, figure, attached caption, section heading, and full paragraph in a meaningful visible order. These facts support T01/T02, LAY-02, and LAY-09 at E03/E04; they do not establish live responsive behavior.
+- **C's comparison structure:** E05 shows equivalent metric cards with consistent label/value/supporting-text roles and a table whose column positions recur across all four groups. The literal “Follow up” and “On track” labels communicate state without requiring a hue distinction. Retain these relationships under LAY-01–04 and T08. The visible table participants sum to 248, and submitted values sum to 186, matching the top metrics; this is an arithmetic check of the depicted data only.
+
+## Prioritized findings
+
+| ID and affected region | Evidence and diagnosis | Rule; severity; confidence | Recommended correction and verification |
+|---|---|---|---|
+| **F01 — A narrow: title, description, body, figure** | E02 visibly cuts off title and paragraph lines at the right image edge and contains no figure. Its SVG retains the 64-unit wide title and places the figure at x=730 inside a 360-unit canvas. Necessary content is lost in this supplied composition. | **LAY-09, T04, T06. Blocking** for the brief's narrow reading presentation. **High confidence** in visible loss; no claim about a nonexistent live implementation. | Use a stacked composition with fitting line lengths, an appropriately scaled title, and the figure inside the canvas, as demonstrated by E04. Keep content-driven height in a future implementation. Correction **proposed, not executed**; B is an existing authored alternative, not a responsive test. |
+| **F02 — A wide and narrow: description and body color** | E01/E02 show pale required prose against the cream background. Opaque SVG colors yield **2.23:1** for description `#aaaaaa` and **2.73:1** for body `#999999`, each against `#fbfaf7`. Both are 18-unit regular text; even the 3:1 large-text threshold would not be met by these pairings. Ratios were calculated from sRGB relative luminance, `(lighter + 0.05) / (darker + 0.05)`. | **T05. Major** legibility concern. **High confidence** in source-palette ratios and their agreement with visible faintness. No global WCAG verdict. Secondary role is not counterevidence: both passages carry required meaning. | Darken the text while retaining its subordinate role through scale and placement. B's description/body colors provide approximately **7.14:1 / 9.81:1** on the same source background. Recheck the final rendered background and states. Correction **not executed**. |
+| **F03 — A wide: body at baselines y=467–555** | E01's paragraph runs almost across the composition in five long lines. Source strings contain **98–119 characters per line**; 18-unit type sits on **22-unit baseline increments** (22/18 ≈ 1.22). Long returns and compressed rhythm are a poor fit for the stated sustained-reading task. The same copy in B uses nine lines at 52–66 characters, with 29/18 ≈ 1.61 baseline increments. | **T02, LAY-06, EDS-03. Major; high confidence** in the authored facts, **medium confidence** in the predicted reading burden without reader testing. Character counts and ratios are diagnostic, not universal pass/fail limits. | Constrain the body independently of the hero and increase leading together, using B as the concrete comparison. Preserve the open area around the reading column instead of filling the width with prose. Correction **not executed**; future text substitutions remain untested. |
+| **F04 — A wide: figure caption** | E01 places “Fig. 01 / A shared courtyard” at the left under the description, while the figure occupies the right side. Authored caption x=56, baseline y=338; figure x=730, y=103, width=414, height=255. The caption is visually grouped with introduction text rather than its subject. Its explicit “Fig. 01” wording and the single figure offer some recovery. | **LAY-02, LAY-08. Major grouping concern; high confidence** in placement, **medium confidence** in how much it delays association. | Place the caption directly below and aligned with the figure, preserving a clear gap before unrelated body content. B does this: figure bottom y=358 and caption baseline y=382 at shared x=730. The 24-unit difference is **edge-to-baseline**, not an ink-to-ink gap. Correction **not executed**. |
+
+## Intentional exceptions and limits
+
+**C's uniform cards are justified by the brief.** Their borders identify independent movable objects; equal treatment supports comparison. Do not replace them with an editorial sequence or manufacture hierarchy by enlarging one metric without a task reason. The table's repeated rows and consistent density are also strengths under LAY-03 and the EDS-01 exception for repeated tasks. The status heading and badge text share x=1002, while badge containers start at x=995: that seven-unit inset is coherent interior alignment, not a misaligned column requiring repair (LAY-07).
+
+**B's quiet space beside the body is useful.** It permits a constrained reading measure while retaining the wide image composition. More uniform density or a second arbitrary column would not automatically improve this task (LAY-06). Its fixed headline breaks are acceptable in the shown controlled compositions; their behavior with other titles is unknown (T04).
+
+These artifacts establish appearance at five authored states only. They cannot establish CSS reflow, intermediate widths, 320-CSS-pixel behavior, 200% text resizing, spacing overrides, DOM/source order, actual browser font selection, keyboard or screen-reader access, menu and row interactions, draggable-widget behavior, focus/hover/error/loading states, or overall accessibility conformance. C has no supplied narrow state. Reader comprehension, task time, actual attention, and business effectiveness were not tested. No designs were edited and no proposed correction or content-transfer test was executed.

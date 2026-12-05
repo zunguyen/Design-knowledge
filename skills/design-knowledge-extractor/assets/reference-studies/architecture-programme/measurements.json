@@ -1,0 +1,555 @@
+{
+  "schema_version": 1,
+  "status": "measured-from-supplied-regions",
+  "recorded_at": "2026-12-05T05:27:30.130260+00:00",
+  "source": {
+    "file": "source.jpeg",
+    "url": null,
+    "sha256": "b43388d6a2af37e9a527e218a332849fd4e2bc19c107cb3bfe7f3225d93add22",
+    "width": 724,
+    "height": 516,
+    "format": "JPEG",
+    "exif_orientation": 1,
+    "capture_date": null,
+    "retrieved_date": "2026-12-05",
+    "css_viewport": null,
+    "device_scale_factor": null,
+    "representation": "User-supplied screenshot with browser chrome and black outer surround",
+    "notes": "Analyze the white webpage region only. The black surround and browser toolbar are part of the supplied capture. Original CSS viewport, device scale, capture date, font family, and font sizes are unknown. No live-site state inspected.",
+    "relative_path": "source.jpeg"
+  },
+  "regions": [
+    {
+      "evidence_id": "E001",
+      "label": "Visible webpage",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 27,
+        "y": 34,
+        "width": 670,
+        "height": 444,
+        "left": 27,
+        "top": 34,
+        "right": 697,
+        "bottom": 478
+      },
+      "edge_uncertainty_px": 2,
+      "normalized": {
+        "x_percent": 3.7,
+        "y_percent": 6.6,
+        "width_percent": 92.5,
+        "height_percent": 86.0
+      },
+      "notes": "Approximate white content area; bottom is the visible browser boundary.",
+      "cropped_by_source": true,
+      "artifact_links": {
+        "source_image": "source.jpeg",
+        "overlay": "overlay.svg#E001"
+      }
+    },
+    {
+      "evidence_id": "E002",
+      "label": "Date rail",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 31,
+        "y": 54,
+        "width": 50,
+        "height": 44,
+        "left": 31,
+        "top": 54,
+        "right": 81,
+        "bottom": 98
+      },
+      "edge_uncertainty_px": 2,
+      "normalized": {
+        "x_percent": 4.3,
+        "y_percent": 10.5,
+        "width_percent": 6.9,
+        "height_percent": 8.5
+      },
+      "notes": "Visible 08 / Mi and two circular marks.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpeg",
+        "overlay": "overlay.svg#E002"
+      }
+    },
+    {
+      "evidence_id": "E003",
+      "label": "Event metadata",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 103,
+        "y": 36,
+        "width": 245,
+        "height": 14,
+        "left": 103,
+        "top": 36,
+        "right": 348,
+        "bottom": 50
+      },
+      "edge_uncertainty_px": 2,
+      "normalized": {
+        "x_percent": 14.2,
+        "y_percent": 7.0,
+        "width_percent": 33.8,
+        "height_percent": 2.7
+      },
+      "notes": "Yellow strip: location, series, venue and time.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpeg",
+        "overlay": "overlay.svg#E003"
+      }
+    },
+    {
+      "evidence_id": "E004",
+      "label": "Speaker heading",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 105,
+        "y": 55,
+        "width": 119,
+        "height": 43,
+        "left": 105,
+        "top": 55,
+        "right": 224,
+        "bottom": 98
+      },
+      "edge_uncertainty_px": 2,
+      "normalized": {
+        "x_percent": 14.5,
+        "y_percent": 10.7,
+        "width_percent": 16.4,
+        "height_percent": 8.3
+      },
+      "notes": "Three lines: speaker, practice, city.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpeg",
+        "overlay": "overlay.svg#E004"
+      }
+    },
+    {
+      "evidence_id": "E005",
+      "label": "Portrait",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 105,
+        "y": 106,
+        "width": 119,
+        "height": 160,
+        "left": 105,
+        "top": 106,
+        "right": 224,
+        "bottom": 266
+      },
+      "edge_uncertainty_px": 2,
+      "normalized": {
+        "x_percent": 14.5,
+        "y_percent": 20.5,
+        "width_percent": 16.4,
+        "height_percent": 31.0
+      },
+      "notes": "Unframed monochrome portrait. No identification inferred from appearance.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpeg",
+        "overlay": "overlay.svg#E005"
+      }
+    },
+    {
+      "evidence_id": "E006",
+      "label": "Photo caption",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 105,
+        "y": 267,
+        "width": 32,
+        "height": 6,
+        "left": 105,
+        "top": 267,
+        "right": 137,
+        "bottom": 273
+      },
+      "edge_uncertainty_px": 2,
+      "normalized": {
+        "x_percent": 14.5,
+        "y_percent": 51.7,
+        "width_percent": 4.4,
+        "height_percent": 1.2
+      },
+      "notes": "Small yellow-backed caption. Text not assessed for actual-size legibility.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpeg",
+        "overlay": "overlay.svg#E006"
+      }
+    },
+    {
+      "evidence_id": "E007",
+      "label": "Event description",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 105,
+        "y": 284,
+        "width": 240,
+        "height": 103,
+        "left": 105,
+        "top": 284,
+        "right": 345,
+        "bottom": 387
+      },
+      "edge_uncertainty_px": 2,
+      "normalized": {
+        "x_percent": 14.5,
+        "y_percent": 55.0,
+        "width_percent": 33.1,
+        "height_percent": 20.0
+      },
+      "notes": "Compact left-aligned prose with visible hyphenation.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpeg",
+        "overlay": "overlay.svg#E007"
+      }
+    },
+    {
+      "evidence_id": "E008",
+      "label": "Source links",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 105,
+        "y": 403,
+        "width": 100,
+        "height": 20,
+        "left": 105,
+        "top": 403,
+        "right": 205,
+        "bottom": 423
+      },
+      "edge_uncertainty_px": 2,
+      "normalized": {
+        "x_percent": 14.5,
+        "y_percent": 78.1,
+        "width_percent": 13.8,
+        "height_percent": 3.9
+      },
+      "notes": "Two website strings. Click behavior unknown.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpeg",
+        "overlay": "overlay.svg#E008"
+      }
+    },
+    {
+      "evidence_id": "E009",
+      "label": "Organizer identity",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 478,
+        "y": 46,
+        "width": 216,
+        "height": 56,
+        "left": 478,
+        "top": 46,
+        "right": 694,
+        "bottom": 102
+      },
+      "edge_uncertainty_px": 2,
+      "normalized": {
+        "x_percent": 66.0,
+        "y_percent": 8.9,
+        "width_percent": 29.8,
+        "height_percent": 10.9
+      },
+      "notes": "Organization text and horizontal rule; mark at right is a separate unverified control.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpeg",
+        "overlay": "overlay.svg#E009"
+      }
+    },
+    {
+      "evidence_id": "E010",
+      "label": "Event separator",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 31,
+        "y": 432,
+        "width": 438,
+        "height": 2,
+        "left": 31,
+        "top": 432,
+        "right": 469,
+        "bottom": 434
+      },
+      "edge_uncertainty_px": 2,
+      "normalized": {
+        "x_percent": 4.3,
+        "y_percent": 83.7,
+        "width_percent": 60.5,
+        "height_percent": 0.4
+      },
+      "notes": "Divider belongs to the event stream, not the whole page.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpeg",
+        "overlay": "overlay.svg#E010"
+      }
+    },
+    {
+      "evidence_id": "E011",
+      "label": "Next event beginning",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 31,
+        "y": 438,
+        "width": 369,
+        "height": 40,
+        "left": 31,
+        "top": 438,
+        "right": 400,
+        "bottom": 478
+      },
+      "edge_uncertainty_px": 2,
+      "normalized": {
+        "x_percent": 4.3,
+        "y_percent": 84.9,
+        "width_percent": 51.0,
+        "height_percent": 7.8
+      },
+      "notes": "Partial next entry at viewport edge; not evidence of a layout clipping bug.",
+      "cropped_by_source": true,
+      "artifact_links": {
+        "source_image": "source.jpeg",
+        "overlay": "overlay.svg#E011"
+      }
+    },
+    {
+      "evidence_id": "E012",
+      "label": "Top-right mark",
+      "method": "manual-estimate",
+      "unit": "source image px",
+      "coordinate_origin": "top-left of original image",
+      "box": {
+        "x": 686,
+        "y": 44,
+        "width": 8,
+        "height": 16,
+        "left": 686,
+        "top": 44,
+        "right": 694,
+        "bottom": 60
+      },
+      "edge_uncertainty_px": 2,
+      "normalized": {
+        "x_percent": 94.8,
+        "y_percent": 8.5,
+        "width_percent": 1.1,
+        "height_percent": 3.1
+      },
+      "notes": "Two stacked circular marks; interactivity and purpose unknown.",
+      "cropped_by_source": false,
+      "artifact_links": {
+        "source_image": "source.jpeg",
+        "overlay": "overlay.svg#E012"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "evidence_id": "R001",
+      "elements": [
+        "E002",
+        "E004"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 74,
+      "signed_vertical_gap_b_after_a": -43,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "horizontal",
+        "from": "a.right",
+        "to": "b.left",
+        "value": 24
+      },
+      "edge_difference_uncertainty_px": 4,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E002",
+        "overlay.svg#E004"
+      ]
+    },
+    {
+      "evidence_id": "R002",
+      "elements": [
+        "E004",
+        "E005"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 0,
+      "signed_vertical_gap_b_after_a": 8,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "vertical",
+        "from": "a.bottom",
+        "to": "b.top",
+        "value": 8
+      },
+      "edge_difference_uncertainty_px": 4,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E004",
+        "overlay.svg#E005"
+      ]
+    },
+    {
+      "evidence_id": "R003",
+      "elements": [
+        "E005",
+        "E006"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 0,
+      "signed_vertical_gap_b_after_a": 1,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "vertical",
+        "from": "a.bottom",
+        "to": "b.top",
+        "value": 1
+      },
+      "edge_difference_uncertainty_px": 4,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E005",
+        "overlay.svg#E006"
+      ]
+    },
+    {
+      "evidence_id": "R004",
+      "elements": [
+        "E006",
+        "E007"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 0,
+      "signed_vertical_gap_b_after_a": 11,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "vertical",
+        "from": "a.bottom",
+        "to": "b.top",
+        "value": 11
+      },
+      "edge_difference_uncertainty_px": 4,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E006",
+        "overlay.svg#E007"
+      ]
+    },
+    {
+      "evidence_id": "R005",
+      "elements": [
+        "E007",
+        "E008"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 0,
+      "signed_vertical_gap_b_after_a": 16,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "vertical",
+        "from": "a.bottom",
+        "to": "b.top",
+        "value": 16
+      },
+      "edge_difference_uncertainty_px": 4,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E007",
+        "overlay.svg#E008"
+      ]
+    },
+    {
+      "evidence_id": "R006",
+      "elements": [
+        "E007",
+        "E009"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 373,
+      "signed_vertical_gap_b_after_a": -341,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": null,
+      "edge_difference_uncertainty_px": 4,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E007",
+        "overlay.svg#E009"
+      ]
+    },
+    {
+      "evidence_id": "R007",
+      "elements": [
+        "E005",
+        "E007"
+      ],
+      "method": "calculated from reviewer-supplied region edges",
+      "unit": "source image px",
+      "left_edge_delta": 0,
+      "signed_vertical_gap_b_after_a": 18,
+      "overlap_area_image_px_squared": 0,
+      "gap_in_shared_strip": {
+        "axis": "vertical",
+        "from": "a.bottom",
+        "to": "b.top",
+        "value": 18
+      },
+      "edge_difference_uncertainty_px": 4,
+      "interpretation": "Estimated geometry, not CSS values, semantic grouping, or perceptual quality.",
+      "artifact_links": [
+        "overlay.svg#E005",
+        "overlay.svg#E007"
+      ]
+    }
+  ],
+  "limits": [
+    "Regions were supplied by a reviewer; boundaries were not detected automatically.",
+    "Image pixels must not be treated as CSS pixels without a verified scale.",
+    "Normalized positions refer to this image, including its crop, not the full original page.",
+    "Uncertainty is a reviewer estimate per edge, not a statistical confidence interval.",
+    "The original image is read only. The SVG is a separate annotation diagram."
+  ]
+}

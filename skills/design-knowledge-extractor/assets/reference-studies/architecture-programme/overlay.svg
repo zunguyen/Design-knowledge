@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="724" height="516" viewBox="0 0 724 516">
+<title>Reviewer-estimated regions in original image pixels</title>
+<desc>Transparent annotation diagram. Keep with the original, unmodified source image and measurements JSON.</desc>
+<g id="E001"><rect x="27" y="34" width="670" height="444" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="30" y="28" font-family="sans-serif" font-size="14" fill="#b54735">E001 Visible webpage</text></g>
+<g id="E002"><rect x="31" y="54" width="50" height="44" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="34" y="48" font-family="sans-serif" font-size="14" fill="#b54735">E002 Date rail</text></g>
+<g id="E003"><rect x="103" y="36" width="245" height="14" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="106" y="30" font-family="sans-serif" font-size="14" fill="#b54735">E003 Event metadata</text></g>
+<g id="E004"><rect x="105" y="55" width="119" height="43" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="108" y="49" font-family="sans-serif" font-size="14" fill="#b54735">E004 Speaker heading</text></g>
+<g id="E005"><rect x="105" y="106" width="119" height="160" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="108" y="100" font-family="sans-serif" font-size="14" fill="#b54735">E005 Portrait</text></g>
+<g id="E006"><rect x="105" y="267" width="32" height="6" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="108" y="261" font-family="sans-serif" font-size="14" fill="#b54735">E006 Photo caption</text></g>
+<g id="E007"><rect x="105" y="284" width="240" height="103" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="108" y="278" font-family="sans-serif" font-size="14" fill="#b54735">E007 Event description</text></g>
+<g id="E008"><rect x="105" y="403" width="100" height="20" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="108" y="397" font-family="sans-serif" font-size="14" fill="#b54735">E008 Source links</text></g>
+<g id="E009"><rect x="478" y="46" width="216" height="56" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="481" y="40" font-family="sans-serif" font-size="14" fill="#b54735">E009 Organizer identity</text></g>
+<g id="E010"><rect x="31" y="432" width="438" height="2" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="34" y="426" font-family="sans-serif" font-size="14" fill="#b54735">E010 Event separator</text></g>
+<g id="E011"><rect x="31" y="438" width="369" height="40" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="34" y="432" font-family="sans-serif" font-size="14" fill="#b54735">E011 Next event beginning</text></g>
+<g id="E012"><rect x="686" y="44" width="8" height="16" fill="none" stroke="#b54735" stroke-width="2"/>
+<text x="689" y="38" font-family="sans-serif" font-size="14" fill="#b54735">E012 Top-right mark</text></g>
+<g id="R001" stroke="#386f87" stroke-width="1.5" fill="none"><path d="M81 62V72 M81 67H105 M105 62V72"/></g>
+<text x="86" y="87" font-family="sans-serif" font-size="13" fill="#386f87">R001: 24 image px ±4</text>
+<g id="R002" stroke="#386f87" stroke-width="1.5" fill="none"><path d="M112 98H122 M117 98V106 M112 106H122"/></g>
+<text x="127" y="107.0" font-family="sans-serif" font-size="13" fill="#386f87">R002: 8 image px ±4</text>
+<g id="R003" stroke="#386f87" stroke-width="1.5" fill="none"><path d="M112 266H122 M117 266V267 M112 267H122"/></g>
+<text x="127" y="271.5" font-family="sans-serif" font-size="13" fill="#386f87">R003: 1 image px ±4</text>
+<g id="R004" stroke="#386f87" stroke-width="1.5" fill="none"><path d="M112 273H122 M117 273V284 M112 284H122"/></g>
+<text x="127" y="283.5" font-family="sans-serif" font-size="13" fill="#386f87">R004: 11 image px ±4</text>
+<g id="R005" stroke="#386f87" stroke-width="1.5" fill="none"><path d="M112 387H122 M117 387V403 M112 403H122"/></g>
+<text x="127" y="400.0" font-family="sans-serif" font-size="13" fill="#386f87">R005: 16 image px ±4</text>
+<g id="R007" stroke="#386f87" stroke-width="1.5" fill="none"><path d="M112 266H122 M117 266V284 M112 284H122"/></g>
+<text x="127" y="280.0" font-family="sans-serif" font-size="13" fill="#386f87">R007: 18 image px ±4</text>
+</svg>
