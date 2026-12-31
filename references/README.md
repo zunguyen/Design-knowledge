@@ -6,6 +6,7 @@ A reference can be something I like, something I rejected, or a technique I want
 | --- | --- |
 | [Posters](posters/README.md) | 39 images in five technique folders, plus my Lệch nhịp experiments |
 | [Websites](websites/README.md) | 12 images and 5 site notes |
+| [Motion](motion/README.md) | 1 GIF with a motion description and prompts |
 
 ## Typography
 

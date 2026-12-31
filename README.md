@@ -4,7 +4,7 @@ A portable library for reverse-engineering visual designs into evidence-based pr
 
 ## Start here
 
-Pick one [poster](references/posters/README.md) or [website screenshot](references/websites/README.md). Trace what catches your eye first and second. Use that observation to choose a question about scale, type, placement, contrast, or empty space.
+Pick one [poster](references/posters/README.md), [website screenshot](references/websites/README.md) or [motion reference](references/motion/README.md). Trace what catches your eye first and second. Use that observation to choose a question about scale, type, placement, contrast, or empty space.
 
 - [References](references/README.md) holds the images and observations about particular designs.
 - [Practice](practice/README.md) holds methods you can try across designs.
