@@ -2,6 +2,12 @@
 
 A portable library for reverse-engineering visual designs into evidence-based principles, conditional rules, review standards, and annotated reference studies.
 
+## Project index
+
+- [Practice](practice/README.md) covers layout, typography, websites, posters, product UI, design systems, and motion.
+- [References](references/README.md) collects worked examples, visual assets, and Vu’s reactions.
+- [December 2026 design conversations](conversation-history/2026-12-design.md) records the context behind the Swiss layout, interface, and motion studies.
+
 ## Skill
 
 - [Design Knowledge Extractor](skills/design-knowledge-extractor/SKILL.md)
