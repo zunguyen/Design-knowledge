@@ -1,6 +1,12 @@
 # Working in the graphic design research lab
 
-Use this repository to help a designer learn from static graphics, posters, typography, illustration, symbols, and website layouts. Start with the designer’s own reference and question. “I like this but I don’t know why” is enough. Earlier conversation records describe past projects. Use the current brief to choose what to study.
+Use this repository to help a designer learn from static graphics, posters, typography, illustration, symbols, and website layouts. For investigation, start with the designer’s own reference and question. For learning, no reference is required. “I like this but I don’t know why” is enough. Earlier conversation records describe past projects. Use the current brief to choose what to study.
+
+## Learning mode (no reference required)
+
+When the designer says “teach me something today”, “let’s learn”, or asks for a design challenge, read [learning/README.md](learning/README.md) and [learning/progress.md](learning/progress.md). Choose a ready lesson from the curriculum using documented progress; prioritize C01, CD01, C02, C03 and CD02 for the first sessions. Do not treat blank status as mastery. If the learner has no new reference, use original diagrams and a suitable asset from this repository. Teach with one concrete question, a visual comparison before the answer, first principles, a controlled change where useful, an exception, a real reference, and a transfer exercise. Ask for the designer's own reading and reasoning before declaring understanding. Keep the lesson proportional to the session, and record evidence only when the designer actually supplies it. Distinguish observation, interpretation, and tested outcome. Provide an offline readable lesson (Markdown and, when appropriate, an HTML demo) for retained new learning. Keep the existing lesson IDs and parallel editions aligned. The HTML browser progress is local; it does not automatically update the Markdown journal. The repository is public; avoid pushing private learning notes without explicit intent.
+
+The learner can open `learning/index.html` directly from the local checkout without an AI agent. Do not require them to bring a reference, install a server, or write code to start a lesson.
 
 ## Load the design-analysis skill
 
