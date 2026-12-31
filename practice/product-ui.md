@@ -2,7 +2,7 @@
 
 ## Where I want the space
 
-For Motion Playground I wanted a generous, visible preview while I changed a curve. A tall stack of settings made that harder. I preferred a small curve editor beside the preview, a compact preset picker with a name and short explanation, and an action to reveal copyable CSS. In this type of desktop tool I like quiet white or neutral surfaces, gray separators, and compact controls around 28–32 CSS px where accessible. [Motion Playground](../references/product-ui/motion-playground.md)
+For Motion Playground I wanted a generous, visible preview while I changed a curve. A tall stack of settings made that harder. I preferred a small curve editor beside the preview, a compact preset picker with a name and short explanation, and an action to reveal copyable CSS. In this type of desktop tool I like quiet white or neutral surfaces, gray separators, and compact controls around 28–32 CSS px where accessible.
 
 For the onboarding workflow I reviewed, a small configuration panel was exactly the problem. The admin needed to compose a welcome message. The editor was where the work happened. Before borrowing the layout from a tool I like, try the most demanding part of the task with real content. [The workflow example](../../../../../knowledge/Zu/me/principles.md#product-and-prototypes)
 

@@ -5,7 +5,7 @@ Start with [layout](layout.md) and [typography](typography.md). This page adds w
 ## Before designing
 
 - Know the audience, content and medium, then choose references.
-- For every new homepage, ask me what role motion should play unless I've already said. The time of day sky belongs to [my portfolio](../references/websites/portfolio.md) only.
+- The time of day sky belongs to [my portfolio](../references/websites/portfolio.md) only.
 
 ## What I've chosen before
 

@@ -1,6 +1,6 @@
 # Web design references
 
-For each new homepage, ask Vu about motion if he hasn’t given a direction for it yet. Choose references once you know the audience, content, and medium.
+Choose references once you know the audience, content, and medium.
 
 ## References with context
 
