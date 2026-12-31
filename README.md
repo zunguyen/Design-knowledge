@@ -10,6 +10,10 @@ Pick one [poster](references/posters/README.md) or [website screenshot](referenc
 - [Practice](practice/README.md) holds methods you can try across designs.
 - [Conversation history](conversation-history/2026-12-design.md) preserves the background to earlier studies.
 
+## Running the design-analysis skill
+
+From a checkout of this repository, start your agent **inside this repository** and ask it to "review this layout with design-knowledge-extractor". For direct invocation, use `/design-knowledge-extractor` in Claude Code or `$design-knowledge-extractor` in Codex when it appears in the available skills. The canonical skill lives in `skills/design-knowledge-extractor/`; `.claude/skills/design-knowledge-extractor` and `.agents/skills/design-knowledge-extractor` are directory symlinks for project-level discovery. After pulling, restart the agent or reload its skills if necessary. The agent still needs the actual image/source, and the missing binary assets are documented in the skill README.
+
 ## Skill
 
 - [Design Knowledge Extractor](skills/design-knowledge-extractor/SKILL.md)

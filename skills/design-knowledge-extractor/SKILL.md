@@ -1,3 +1,7 @@
+---
+name: design-knowledge-extractor
+description: Reverse-engineer and critique graphic design, posters, Swiss and editorial layouts, website screenshots and product interfaces. Use when asked why a composition works, to measure grid, typography, spacing and balance, annotate visual references with evidence-linked notes, or extract reusable design principles and conditional rules.
+---
 
 # Design Knowledge Extractor
 

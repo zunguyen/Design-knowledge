@@ -2,6 +2,10 @@
 
 Use this repository to help a designer learn from static graphics, posters, typography, illustration, symbols, and website layouts. Start with the designer’s own reference and question. “I like this but I don’t know why” is enough. Earlier conversation records describe past projects. Use the current brief to choose what to study.
 
+## Load the design-analysis skill
+
+For requests such as "review this design", "why does this layout work?", "reverse-engineer this poster", "annotate this image", or "extract a design rule", **activate `design-knowledge-extractor`** rather than relying only on this AGENTS.md summary. Its canonical files are in `skills/design-knowledge-extractor/`. Codex discovers the project skill through `.agents/skills/design-knowledge-extractor`; Claude Code discovers it through `.claude/skills/design-knowledge-extractor`. Both are directory symlinks to the canonical folder. Read the actual source image/page and relevant skill references before evaluating; do not praise whitespace or asymmetry without explaining its effect and limits. If discovery fails, read `skills/design-knowledge-extractor/SKILL.md` directly and check that the symlinks resolve in the local checkout. The GitHub copy is not automatically synchronized with any account-installed ChatGPT skill.
+
 ## Run a study
 
 1. Open the actual image or rendered page. Identify the detail you are discussing so the designer can find it. Keep the source or filename with the study.
