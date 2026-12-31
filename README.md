@@ -1,6 +1,12 @@
 # Design Knowledge
 
-A portable library for reverse-engineering visual designs into evidence-based principles, conditional rules, review standards, and annotated reference studies.
+A personal visual design school and research lab: learn visual principles, investigate existing designs, and practice independent creative judgment. The reference library and analysis skill retain evidence-based principles, conditional rules, review standards, and annotated studies.
+
+## Learn without bringing a reference
+
+Open [learning/index.html](learning/index.html) in a browser from your local checkout for ten visual lessons, interactive experiments and progress tracking. No server or AI is required. On GitHub, read the [learning curriculum](learning/README.md) and [progress journal](learning/progress.md) in Markdown.
+
+Start with composition C01 and conceptual design CD01. Use **Learn** for curriculum-driven study, **Investigate** for reference analysis, and **Practice** for transfer challenges. See [learning/README.md](learning/README.md) for the seven disciplines and proposed roadmap.
 
 ## Start here
 
